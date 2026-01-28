@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Cat Switch ON and OFF Project</title>
+        <link rel="stylesheet" href="style.css">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    </head>
+    <body>
+        <div class = "dark-background text-center">
+            <div>
+                <img id="bulbImage" src = "https://d2clawv67efefq.cloudfront.net/ccbp-dynamic-webapps/bulb-go-on-img.png" class = "bulb-Image"/>
+            </div>
+            <div>
+                <img id="catImage" src="https://d2clawv67efefq.cloudfront.net/ccbp-dynamic-webapps/cat-img.png" class="cat-Image"/>
+            </div>
+            <div class="d-flex flex-row justify-content-center pt-5">
+                <div class="switch-Board">
+                    <h1 id="switchStatus" class="switch-Status">Switch Board</h1>
+                    <button id="onSwitch" class="on-Switch" onclick="switchOn()">ON</button>
+                    <button id="offSwitch" class="off-Switch" onclick="switchOff()">OFF</button>
+                </div>
+            </div>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
